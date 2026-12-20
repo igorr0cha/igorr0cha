@@ -14,7 +14,7 @@
 
 Sou **desenvolvedor de software full-stack** e construo o caminho inteiro de uma solução: do levantamento do problema ao deploy, e depois a observabilidade para saber se ela continua funcionando.
 
-Hoje atuo em **sistemas web de missão crítica na Polícia Federal** (terceirizado), com **Oracle PL/SQL e Oracle APEX**, **APIs**, **pipelines de dados** e **IA aplicada**. Comecei na área de dados, passei por automação e full-stack, e fui juntando as peças. Curso **Ciência da Computação no CEUB** (conclusão em dez/2026).
+Hoje atuo em **sistemas web de missão crítica na Polícia Federal** (terceirizado), com **Oracle PL/SQL e Oracle APEX**, **APIs**, **pipelines de dados** e **IA aplicada**. Comecei na área de dados, passei por automação e full-stack, e fui juntando as peças. Sou **bacharel em Ciência da Computação pelo CEUB** (dez/2026).
 
 > *Parte do que eu faço roda em ambiente institucional e o código não é público. Por isso aqui você vê projetos abertos, as tecnologias que domino e o que venho aprendendo.*
 
