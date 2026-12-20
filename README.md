@@ -8,7 +8,7 @@ Boa parte do que faço roda em ambiente institucional e o código não é públi
 
 ## No momento
 
-- Construindo o Odontoteca, um sistema de prontuário para clínicas-escola, em Rust e PostgreSQL.
+- Desenvolvendo o Juriscope, meu TCC.
 - Estudando nuvem (Google Cloud), IA em produção e mais Rust.
 - Escrevendo o que aprendo, para fixar.
 
@@ -18,6 +18,6 @@ Boa parte do que faço roda em ambiente institucional e o código não é públi
 - [Scrapping-Dados-ONR](https://github.com/igorr0cha/Scrapping-Dados-ONR) e [carto.io](https://github.com/igorr0cha/carto.io): coleta de dados de cartórios do país, com uma fila no banco que retoma de onde parou.
 - [meu_compilador](https://github.com/igorr0cha/meu_compilador): analisador léxico e sintático de Portugol em C++.
 
-Python, TypeScript, PL/SQL, Rust, C++, PostgreSQL, Docker.
+Python, TypeScript, PL/SQL, C++, PostgreSQL, Docker.
 
 [LinkedIn](https://www.linkedin.com/in/igor-roch4/) · [igort10rocha@gmail.com](mailto:igort10rocha@gmail.com)
