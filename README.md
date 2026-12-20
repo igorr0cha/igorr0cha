@@ -1,70 +1,155 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=102b79"/>
+<div align="center">
 
-<div align="left">
-  <h1> <img src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" width="45" /> Ígor Tavares Rocha</h1>
+<img src="assets/hero.svg" alt="Ígor Tavares Rocha - Software Engineer" width="100%"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/igor-roch4/"><img src="https://img.shields.io/badge/LinkedIn-igor--roch4-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:igort10rocha@gmail.com"><img src="https://img.shields.io/badge/E--mail-igort10rocha-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Bras%C3%ADlia-DF-102b79?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+
 </div>
 
-📍Brasília, DF
+## 👋 Sobre
 
-<div align="left">
-  <h1>Ígor Tavares Rocha</h1>
+Sou **desenvolvedor de software full-stack** e construo o caminho inteiro de uma solução: do levantamento do problema ao deploy, e depois a observabilidade para saber se ela continua funcionando.
+
+Hoje atuo em **sistemas web de missão crítica na Polícia Federal** (terceirizado), com **Oracle PL/SQL e Oracle APEX**, **APIs**, **pipelines de dados** e **IA aplicada**. Comecei na área de dados, passei por automação e full-stack, e fui juntando as peças. Curso **Ciência da Computação no CEUB** (conclusão em dez/2026).
+
+> *Parte do que eu faço roda em ambiente institucional e o código não é público. Por isso aqui você vê projetos abertos, as tecnologias que domino e o que venho aprendendo.*
+
+<br/>
+
+<div align="center">
+<img src="assets/trajetoria.svg" alt="Trajetória: dados, automação, full-stack, sistemas críticos, IA e nuvem" width="100%"/>
 </div>
 
-### `Software Engineer | Python, TypeScript & Oracle ⏳`
+<br/>
 
-## 💼 Experiência & Projetos de Impacto
+## 🧭 O que eu faço
 
-### **Desenvolvedor na @ Polícia Federal (Terceirizado)**
-Atuação na manutenção e evolução de sistemas web de missão crítica a nível nacional. Foco no desenvolvimento de soluções robustas utilizando o ecossistema Oracle, PL/SQL e Oracle APEX, além da criação e consumo de APIs complexas aplicando, rotineiramentes, princípios SOLID e design patterns.
+Clique para abrir cada frente:
 
----
+<details>
+<summary><b>🤖 IA aplicada</b>: RAG, chatbots e automação com LLMs</summary>
+<br/>
 
-## 🛠️ Stack Tecnológica
+- Assistentes que respondem com base em documentos próprios, usando **RAG** (embeddings, busca vetorial com `pgvector` e `ChromaDB`).
+- **Transcrição de áudio** (Whisper) e **sumarização** com LLMs, hospedados (Groq, OpenAI, Gemini) ou **locais** (Ollama, com GPU).
+- Interfaces de chat baseadas em **Open WebUI** e agentes que usam ferramentas.
+- Cuidados que fazem diferença: citação de fontes, **revisão humana** antes de qualquer ação e fallback quando o modelo falha.
 
-### **Linguagens & Frameworks**
-<div>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</details>
+
+<details>
+<summary><b>🗄️ Dados e back-end</b>: PL/SQL, Oracle APEX, Python e APIs</summary>
+<br/>
+
+- **PL/SQL** e **Oracle APEX / ORDS**: packages, importações em lote, regras de negócio no banco e APIs REST.
+- **Python (FastAPI)**, **Node.js / NestJS** e **TypeScript** para serviços, integrações e filas de trabalho.
+- **Oracle, PostgreSQL, SQL Server, Redis e MongoDB**, com modelagem relacional, migrations (Alembic) e *connection pooling* (PgBouncer).
+- **SOLID**, design patterns e testes automatizados (`pytest`).
+
+</details>
+
+<details>
+<summary><b>⚙️ Automação e ETL</b>: bots, scraping e pipelines</summary>
+<br/>
+
+- Robôs (**Selenium, Playwright**) resilientes, com retentativas, checkpoints e idempotência.
+- **ETLs orientados a eventos**: mensageria (RabbitMQ, Redis Streams), workers em paralelo e quarentena para dados com problema.
+- Orquestração de rotinas com **Apache Airflow**.
+- Resultado típico: um processo que levava **dias de trabalho manual** passar a rodar em minutos.
+
+</details>
+
+<details>
+<summary><b>🏗️ Infraestrutura e observabilidade</b>: Docker, CI/CD e GitOps</summary>
+<br/>
+
+- **Docker / Compose**, virtualização com **Proxmox VE** e Linux.
+- **CI/CD** com GitHub Actions e GHCR, **GitOps** com Kubernetes (K3s), ArgoCD e Kustomize, e gestão de segredos fora do Git.
+- **Observabilidade**: Grafana, Loki, Promtail e Prometheus, com dashboards, retenção de logs e alertas no Microsoft Teams.
+- Documentação que fica: **runbooks, manuais e ADRs** (registros de decisão de arquitetura).
+
+</details>
+
+<br/>
+
+<div align="center">
+<img src="assets/pipeline.svg" alt="Fluxo do dado à decisão: fontes, filas, workers, dados, IA e painéis" width="100%"/>
 </div>
 
-### **Dados, Infra & Boas Práticas**
-<div>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SOLID-000000?style=for-the-badge&logo=codacy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Clean_Code-1572B6?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<br/>
+
+## 🧰 Stack
+
+<div align="center">
+<img src="assets/stack.svg" alt="Tecnologias" width="100%"/>
 </div>
 
-### **Ferramentas de Desenvolvimento**
-<div>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<br/>
+
+## 🚀 Projetos abertos
+
+> Clique em um card para abrir o repositório.
+
+<table align="center">
+<tr>
+<td><a href="https://github.com/Borracheiros/Juriscope"><img src="assets/card-juriscope.svg" alt="Juriscope" width="100%"/></a></td>
+<td><a href="https://github.com/igorr0cha/Scrapping-Dados-ONR"><img src="assets/card-onr.svg" alt="Scrapping-Dados-ONR" width="100%"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/igorr0cha/meu_compilador"><img src="assets/card-compilador.svg" alt="meu_compilador" width="100%"/></a></td>
+<td><a href="https://github.com/igorr0cha/carto.io"><img src="assets/card-cartoio.svg" alt="carto.io" width="100%"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/igorr0cha/orion-juridico-landing"><img src="assets/card-orion.svg" alt="orion-juridico-landing" width="100%"/></a></td>
+<td><a href="https://github.com/igorr0cha/testes_02"><img src="assets/card-testes.svg" alt="testes_02" width="100%"/></a></td>
+</tr>
+</table>
+
+### 🔒 Em construção (privados)
+
+<div align="center">
+<img src="assets/em-construcao.svg" alt="Projetos em construção: Odontoteca, OfertaZap e bot de monitoramento" width="100%"/>
 </div>
 
----
+<br/>
 
-## 📊 Estatísticas
-<div align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorr0cha&layout=compact&theme=chartreuse-dark&font=Iosevka&langs_count=10" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=igorr0cha&show_icons=true&theme=chartreuse-dark&count_private=true&font=Iosevka" />
+## 📚 No meu radar
+
+Estudos que complementam o dia a dia e que registro no [Igor Study Hub TI](https://github.com/igorr0cha/Igor_Study_Hub_TI):
+
+| Frente | O que estou aprofundando |
+| :-- | :-- |
+| ☁️ **Nuvem** | Google Cloud, arquitetura e custo de serviços gerenciados |
+| 🧠 **IA em produção** | Avaliação de modelos, RAG com métricas, agentes e guardrails |
+| 🦀 **Sistemas** | Rust para back-ends seguros e de alto desempenho |
+| 🌐 **Redes** | Fundamentos (Cisco Networking Basics) e modelagem de redes |
+| 🌍 **Inglês** | Avançado, com certificado de 528 horas |
+
+<br/>
+
+## 📊 Atividade
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorr0cha&layout=compact&theme=chartreuse-dark&font=Iosevka&langs_count=10" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=igorr0cha&show_icons=true&theme=chartreuse-dark&count_private=true&font=Iosevka" />
 </div>
 
-## 📬 Vamos nos conectar?
-<div>
-  <a href="https://www.linkedin.com/in/igor-roch4/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:igort10rocha@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<br/>
+
+## 📬 Vamos conversar?
+
+Se você curtiu algum projeto, quer trocar uma ideia sobre IA, dados ou infraestrutura, ou tem uma oportunidade, é só chamar:
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/igor-roch4/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:igort10rocha@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </div>
 
+<br/>
 
-<br>
-<img src="https://raw.githubusercontent.com/igorr0cha/igorr0cha/output/snake.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/igorr0cha/igorr0cha/output/snake.svg" alt="Snake animation" width="100%"/>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=102b79&height=100&section=footer"/>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235" role="img" aria-label="Trajetória profissional">
+<defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<rect width="1000" height="235" rx="18" fill="#0b1020"/>
+<text x="500" y="40" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3">Trajetória</text>
+<line x1="120" y1="110" x2="880" y2="110" stroke="#1d2a52" stroke-width="4" stroke-linecap="round"/>
+<line x1="120" y1="110" x2="880" y2="110" stroke="url(#lg)" stroke-width="4" stroke-linecap="round" stroke-dasharray="760" stroke-dashoffset="760">
+  <animate attributeName="stroke-dashoffset" values="760;0;0;760" keyTimes="0;.72;.93;1" dur="12s" repeatCount="indefinite"/></line>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.06;0.1;0.93;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="120" cy="110" r="13" fill="#38bdf8" stroke="#38bdf8" stroke-width="3" >
+        <animate attributeName="r" values="11;15;11" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="120" y="80" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="13" fill="#38bdf8">set/2024</text>
+      <text x="120" y="156" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Dados</text>
+      <text x="120" y="178" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11.5" fill="#8b9bb4">KPIs · dashboards · Excel</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22;0.26;0.93;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="310" cy="110" r="13" fill="#a78bfa" stroke="#a78bfa" stroke-width="3" >
+        <animate attributeName="r" values="11;15;11" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="310" y="80" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="13" fill="#a78bfa">mar/2025</text>
+      <text x="310" y="156" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Automação</text>
+      <text x="310" y="178" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11.5" fill="#8b9bb4">Python · bots · APIs de IA</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.37;0.41;0.93;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="500" cy="110" r="13" fill="#34d399" stroke="#34d399" stroke-width="3" >
+        <animate attributeName="r" values="11;15;11" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="500" y="80" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="13" fill="#34d399">set/2025</text>
+      <text x="500" y="156" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Full-stack</text>
+      <text x="500" y="178" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11.5" fill="#8b9bb4">React · TypeScript · SQL</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.52;0.56;0.93;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="690" cy="110" r="13" fill="#fbbf24" stroke="#fbbf24" stroke-width="3" >
+        <animate attributeName="r" values="11;15;11" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="690" y="80" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="13" fill="#fbbf24">ago/2026</text>
+      <text x="690" y="156" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Sistemas críticos</text>
+      <text x="690" y="178" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11.5" fill="#8b9bb4">PL/SQL · Oracle APEX · IA</text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.68;0.72;0.93;1" dur="12s" repeatCount="indefinite"/>
+      <circle cx="880" cy="110" r="11" fill="none" stroke="#f472b6" stroke-width="3" stroke-dasharray="4 4">
+        <animate attributeName="r" values="9;13;9" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="880" y="80" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="13" fill="#f472b6">próximo</text>
+      <text x="880" y="156" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3">IA e nuvem</text>
+      <text x="880" y="178" text-anchor="middle" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11.5" fill="#8b9bb4">agentes · cloud · dados</text></g>
+</svg>

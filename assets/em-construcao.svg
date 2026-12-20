@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Projetos em construção (privados)"><rect width="1000" height="190" rx="18" fill="#0b1020"/><g transform="translate(14 18)">
+      <rect width="312" height="154" rx="14" fill="#0e1630" stroke="#38bdf8" stroke-opacity=".55" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" from="22" to="0" dur="2.5s" repeatCount="indefinite"/></rect>
+      <g transform="translate(278 18)" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="0" y="7" width="16" height="12" rx="2" fill="#38bdf8" fill-opacity=".25"/><path d="M3 7V4a5 5 0 0 1 10 0v3"/></g>
+      <text x="20" y="38" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Odontoteca</text>
+      <text x="20" y="60" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="12" fill="#38bdf8">Rust · PostgreSQL · RLS</text>
+      <text x="20" y="92" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c3cde0">Prontuário odontológico SaaS multi-tenant,</text>
+      <text x="20" y="112" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c3cde0">com isolamento por instituição e LGPD.</text>
+      <text x="20" y="138" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11" fill="#8b9bb4">repositório privado</text></g><g transform="translate(340 18)">
+      <rect width="312" height="154" rx="14" fill="#0e1630" stroke="#34d399" stroke-opacity=".55" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" from="22" to="0" dur="2.5s" repeatCount="indefinite"/></rect>
+      <g transform="translate(278 18)" fill="none" stroke="#34d399" stroke-width="2"><rect x="0" y="7" width="16" height="12" rx="2" fill="#34d399" fill-opacity=".25"/><path d="M3 7V4a5 5 0 0 1 10 0v3"/></g>
+      <text x="20" y="38" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">OfertaZap</text>
+      <text x="20" y="60" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="12" fill="#34d399">TypeScript · Prisma · Postgres</text>
+      <text x="20" y="92" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c3cde0">Descoberta e distribuição assistida de</text>
+      <text x="20" y="112" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c3cde0">ofertas afiliadas, com painel e extensão.</text>
+      <text x="20" y="138" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11" fill="#8b9bb4">repositório privado</text></g><g transform="translate(666 18)">
+      <rect width="312" height="154" rx="14" fill="#0e1630" stroke="#a78bfa" stroke-opacity=".55" stroke-dasharray="6 5"><animate attributeName="stroke-dashoffset" from="22" to="0" dur="2.5s" repeatCount="indefinite"/></rect>
+      <g transform="translate(278 18)" fill="none" stroke="#a78bfa" stroke-width="2"><rect x="0" y="7" width="16" height="12" rx="2" fill="#a78bfa" fill-opacity=".25"/><path d="M3 7V4a5 5 0 0 1 10 0v3"/></g>
+      <text x="20" y="38" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">Bot de monitoramento</text>
+      <text x="20" y="60" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="12" fill="#a78bfa">Node.js · Playwright</text>
+      <text x="20" y="92" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c3cde0">Recuperação automática em vários níveis,</text>
+      <text x="20" y="112" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#c3cde0">watchdog e alertas em tempo real.</text>
+      <text x="20" y="138" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="11" fill="#8b9bb4">repositório privado</text></g></svg>

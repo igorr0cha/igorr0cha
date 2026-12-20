@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Ígor Tavares Rocha - Software Engineer">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset=".55" stop-color="#0f1c4d"/><stop offset="1" stop-color="#1b1146"/></linearGradient>
+  <linearGradient id="lg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7aa2ff" stroke-opacity=".08"/>
+    <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="40 40" dur="6s" repeatCount="indefinite"/></pattern>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="round"><rect width="1000" height="320" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+  <rect width="1000" height="320" fill="url(#bg)"/>
+  <rect width="1000" height="320" fill="url(#grid)"/>
+  <circle cx="120" cy="40" r="170" fill="#38bdf8" opacity=".07"><animate attributeName="r" values="150;190;150" dur="8s" repeatCount="indefinite"/></circle>
+  <line x1="620" y1="60" x2="700" y2="130" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="620;630;620" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="60;68;60" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="700;692;700" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="130;140;130" dur="9s" repeatCount="indefinite"/>
+    </line><line x1="700" y1="130" x2="790" y2="70" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="700;692;700" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="130;140;130" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="790;799;790" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="70;61;70" dur="8s" repeatCount="indefinite"/>
+    </line><line x1="790" y1="70" x2="880" y2="140" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="790;799;790" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="70;61;70" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="880;870;880" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="140;147;140" dur="10s" repeatCount="indefinite"/>
+    </line><line x1="880" y1="140" x2="940" y2="60" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="880;870;880" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="140;147;140" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="940;946;940" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="60;70;60" dur="7s" repeatCount="indefinite"/>
+    </line><line x1="700" y1="130" x2="660" y2="220" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="700;692;700" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="130;140;130" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="660;669;660" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="220;212;220" dur="9s" repeatCount="indefinite"/>
+    </line><line x1="660" y1="220" x2="770" y2="250" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="660;669;660" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="220;212;220" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="770;761;770" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="250;243;250" dur="8s" repeatCount="indefinite"/>
+    </line><line x1="770" y1="250" x2="860" y2="225" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="770;761;770" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="250;243;250" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="860;868;860" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="225;234;225" dur="11s" repeatCount="indefinite"/>
+    </line><line x1="860" y1="225" x2="950" y2="270" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="860;868;860" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="225;234;225" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="950;943;950" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="270;261;270" dur="9s" repeatCount="indefinite"/>
+    </line><line x1="880" y1="140" x2="860" y2="225" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="880;870;880" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="140;147;140" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="860;868;860" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="225;234;225" dur="11s" repeatCount="indefinite"/>
+    </line><line x1="560" y1="150" x2="700" y2="130" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="560;567;560" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="150;159;150" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="700;692;700" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="130;140;130" dur="9s" repeatCount="indefinite"/>
+    </line><line x1="560" y1="150" x2="660" y2="220" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="560;567;560" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="150;159;150" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="660;669;660" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="220;212;220" dur="9s" repeatCount="indefinite"/>
+    </line><line x1="580" y1="280" x2="770" y2="250" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="580;590;580" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="280;274;280" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="770;761;770" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="250;243;250" dur="8s" repeatCount="indefinite"/>
+    </line><line x1="790" y1="70" x2="940" y2="60" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="790;799;790" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="70;61;70" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="940;946;940" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="60;70;60" dur="7s" repeatCount="indefinite"/>
+    </line><line x1="620" y1="60" x2="560" y2="150" stroke="url(#lg)" stroke-width="1.2" opacity=".55">
+      <animate attributeName="x1" values="620;630;620" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="y1" values="60;68;60" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="560;567;560" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="150;159;150" dur="10s" repeatCount="indefinite"/>
+    </line><circle r="4.5" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="cx" values="620;630;620" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;68;60" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#a78bfa" filter="url(#glow)">
+      <animate attributeName="cx" values="700;692;700" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="130;140;130" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="3.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#34d399" filter="url(#glow)">
+      <animate attributeName="cx" values="790;799;790" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="70;61;70" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="4.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="cx" values="880;870;880" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="140;147;140" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="5.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#a78bfa" filter="url(#glow)">
+      <animate attributeName="cx" values="940;946;940" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;70;60" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#34d399" filter="url(#glow)">
+      <animate attributeName="cx" values="660;669;660" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="220;212;220" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="3.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="cx" values="770;761;770" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="250;243;250" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="4.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#a78bfa" filter="url(#glow)">
+      <animate attributeName="cx" values="860;868;860" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="225;234;225" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="5.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#34d399" filter="url(#glow)">
+      <animate attributeName="cx" values="950;943;950" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="270;261;270" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#38bdf8" filter="url(#glow)">
+      <animate attributeName="cx" values="560;567;560" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="150;159;150" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="3.5s" repeatCount="indefinite"/>
+    </circle><circle r="4.5" fill="#a78bfa" filter="url(#glow)">
+      <animate attributeName="cx" values="580;590;580" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="280;274;280" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.5;6;3.5" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  <text x="60" y="78" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="15" fill="#38bdf8" opacity="0">~/igorr0cha $ whoami<animate attributeName="opacity" from="0" to="1" dur=".8s" fill="freeze"/></text>
+  <text x="60" y="152" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" fill="url(#tg)" opacity="0">Ígor Tavares Rocha
+    <animate attributeName="opacity" from="0" to="1" dur="1s" begin=".3s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="-24 0" to="0 0" dur="1s" begin=".3s" fill="freeze"/></text>
+  <clipPath id="c0"><rect x="60" y="180" height="40" width="0">
+        <animate attributeName="width" values="0;633.6;633.6;0;0" keyTimes="0;0.1;0.27;0.32;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+      <text x="60" y="206" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="22" fill="#e6edf3" textLength="633.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Software Engineer | Python | TypeScript | PL/SQL</text>
+<clipPath id="c1"><rect x="60" y="180" height="40" width="0">
+        <animate attributeName="width" values="0;0;475.2;475.2;0;0" keyTimes="0;0.33;0.43;0.6;0.65;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+      <text x="60" y="206" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="22" fill="#e6edf3" textLength="475.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">IA aplicada: RAG, chatbots e agentes</text>
+<clipPath id="c2"><rect x="60" y="180" height="40" width="0">
+        <animate attributeName="width" values="0;0;514.8;514.8;0;0" keyTimes="0;0.67;0.77;0.93;0.99;1" dur="15s" repeatCount="indefinite"/></rect></clipPath>
+      <text x="60" y="206" font-family="'Cascadia Code', 'Courier New', Consolas, monospace" font-size="22" fill="#e6edf3" textLength="514.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Automação, ETL e infra de ponta a ponta</text>
+<rect y="187" width="10" height="24" fill="#38bdf8" opacity=".95">
+    <animate attributeName="x" values="64;697.6;697.6;64;64;539.2;539.2;64;64;578.8;578.8;64;64" keyTimes="0;0.1;0.27;0.32;0.33;0.43;0.6;0.65;0.67;0.77;0.93;0.99;1" dur="15s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+  <text x="60" y="262" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8b9bb4">Brasília, DF  ·  Ciência da Computação (CEUB)  ·  construo software do dado à decisão</text>
+  <rect x="60" y="282" width="120" height="3" rx="1.5" fill="url(#lg)"><animate attributeName="width" values="40;240;40" dur="5s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
