@@ -1,36 +1,23 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Ígor Rocha" src="assets/banner-light.svg">
-</picture>
+# Ígor Rocha
 
-Sou desenvolvedor full-stack em Brasília. Gosto de cuidar do sistema inteiro, do banco à tela, e o que mais me puxa hoje é montar o que fica em volta de um modelo de IA: RAG, agentes e uma pessoa conferindo o resultado antes dele valer.
+Desenvolvedor full-stack em Brasília. Engenharia de IA, dados e infraestrutura.
 
-**[Meu site](https://igorr0cha-woad.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/igor-roch4/) · [igort10rocha@gmail.com](mailto:igort10rocha@gmail.com)
+[Site](https://igorr0cha-woad.vercel.app) · [LinkedIn](https://www.linkedin.com/in/igor-roch4/) · [igort10rocha@gmail.com](mailto:igort10rocha@gmail.com)
 
-### Trajetória
+### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trajetoria-dark.svg">
-  <img alt="Linha do tempo de 2021 até hoje, com trabalho, faculdade e projetos acontecendo ao mesmo tempo" src="assets/trajetoria-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/arquitetura-dark.svg">
+  <img alt="A stack desenhada como a arquitetura de um sistema: interface, API e serviços, filas e robôs, dados e IA, sobre linguagens, infraestrutura e observabilidade" src="assets/arquitetura-light.svg">
 </picture>
 
-Desde 2023 trabalho e faculdade andaram juntos, e os projetos entraram no meio. Dados e Dev I foram estágios, Dev II foi trainee e PF é a Polícia Federal, onde estou como terceirizado. No [site](https://igorr0cha-woad.vercel.app/#trajetoria) dá para passar o mouse e ver o que acontecia em cada mês.
+Cada caixa é uma camada de um sistema e as tecnologias são as que uso nela. A bolinha é uma requisição passando por tudo.
 
-### Tecnologias
+### Linguagens
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-dark.svg">
-  <img alt="Tecnologias que uso, agrupadas em IA, dados e aplicações, e infraestrutura" src="assets/tecnologias-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/linguagens-dark.svg">
+  <img alt="Linguagens nos meus repositórios públicos" src="assets/linguagens-light.svg">
 </picture>
 
-### Código aberto
-
-Boa parte do que faço roda em ambiente institucional e o código não é público. O que dá para ver está aqui:
-
-- [Juriscope](https://github.com/Borracheiros/Juriscope): plataforma jurídica multi-tenant, meu TCC.
-- [Scrapping-Dados-ONR](https://github.com/igorr0cha/Scrapping-Dados-ONR) e [carto.io](https://github.com/igorr0cha/carto.io): coleta de dados de cartórios do país, com uma fila no banco que retoma de onde parou.
-- [meu_compilador](https://github.com/igorr0cha/meu_compilador): analisador léxico e sintático de Portugol em C++.
-
-### No momento
-
-Desenvolvendo o Juriscope, estudando Google Cloud e IA em produção, e escrevendo o que aprendo [no blog do site](https://igorr0cha-woad.vercel.app/blog).
+Bytes de código dos meus repositórios públicos, sem HTML e CSS. Boa parte do que faço roda em ambiente institucional e não está aqui.
